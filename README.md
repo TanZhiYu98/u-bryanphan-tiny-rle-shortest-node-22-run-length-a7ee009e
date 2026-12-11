@@ -1,4 +1,6 @@
+# Run Tally
 ![](https://make.fun/badge/u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e.svg)
 ![](https://make.fun/badge/u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e/TanZhiYu98/u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e/rank.svg)
 ![](https://make.fun/badge/u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e/TanZhiYu98/u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e/reward.svg)
 <https://make.fun/bounty/u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e>
+Count each streak.
